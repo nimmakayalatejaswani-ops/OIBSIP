@@ -1,164 +1,105 @@
 
-# 💙 N. TEJASWANI
-### Personal Portfolio | Computer Science Engineering Student
+# Tejaswani Nimmakayala | Professional Portfolio
 
-> "Learning Today, Building Tomorrow!"
+## About the Project
 
-Welcome to my personal portfolio! This website showcases my academic journey, technical skills, internship experience, projects and career interests.
+This is my personal professional portfolio website. It presents my academic background, technical skills, internship experience, projects, workshops and career interests in a clean and responsive design.
 
----
+The website uses an elegant plum, mauve and ivory colour palette with separate sections and smooth navigation.
 
-## 👩‍💻 About Me
+## About Me
 
-I am **N. Tejaswani**, a Computer Science and Engineering student at Annamacharya Institute of Technology and Science, Tirupati.
+I am a B.Tech Computer Science Engineering student at Annamacharya Institute of Technology and Sciences, Tirupati.
 
-I am passionate about technology, creative website development and learning new skills. I enjoy transforming ideas into meaningful digital experiences.
-
-- 🎓 B.Tech – Computer Science and Engineering
-- 🏫 Annamacharya Institute of Technology and Science, Tirupati
-- 📅 Expected Graduation: 2028
-- 💡 Interested in Web Development, UI/UX Design and Full Stack Development
-- 🌱 Always eager to learn and explore new technologies
-
----
-
-## 🎯 Career Objective
-
-To establish a career in the IT industry by applying my technical knowledge, creativity and problem-solving abilities. I aim to continuously develop my skills, gain practical experience and contribute to innovative projects.
-
----
-
-## 🛠️ Technical Skills
-
-| Category | Skills |
-|---|---|
-| Programming Language | Java |
-| Web Technologies | HTML5, CSS3 |
-| Database | SQL |
-| Design Tool | Canva |
-| Areas of Interest | UI/UX, Web Development, Full Stack Development |
-
----
-
-## 💼 Internship Experience
-
-### 1. InAmigos Foundation – Web Development Intern
-
-- Practiced website creation using Wix.
-- Explored website improvement ideas.
-- Worked on NGO website design concepts.
-- Explored Figma for designing website features.
-
-### 2. Oasis Infobyte – Web Development and Designing Intern
-
-- Developing practical frontend projects.
-- Practicing HTML5 and CSS3.
-- Improving website design and development skills.
-- Gaining hands-on experience through project-based learning.
-
----
-
-## 🚀 Projects
-
-### 1. Wanderly – Travel Landing Page
-
-A travel-themed landing page designed to showcase beautiful destinations.
-
-**Features:**
-- Attractive homepage and navigation.
-- Popular destination cards.
-- About and Contact sections.
-- Responsive-friendly design.
-
-**Technologies:** HTML5, CSS3.
-
-### 2. Personal Portfolio Website
-
-A professional portfolio website designed in a full-screen slide presentation format.
-
-**Features:**
-- Five separate full-screen sections.
-- Smooth scrolling navigation.
-- Keyboard navigation using arrow keys.
-- About, Skills, Projects and Contact sections.
-- Responsive design for mobile devices.
-
-**Technologies:** HTML5, CSS3, JavaScript.
-
-### 3. Food Waste Management – Hackathon Concept
-
-A proposed solution to connect food donors with NGOs and volunteers.
-
-**Proposed Features:**
-- Listing excess food with quantity and location.
-- Matching donors with suitable NGOs.
-- Considering pickup urgency.
-- Supporting timely food collection and distribution.
-
----
-
-## 🎓 Education
-
-| Qualification | Score |
-|---|---|
-| B.Tech CSE | CGPA 8.88 |
-| Intermediate | 941/1000 |
-| SSC | 553/600 |
-
-**College:** Annamacharya Institute of Technology and Science, Tirupati.
-
-**Expected Graduation:** 2028.
-
----
-
-## 🌟 Strengths
-
-- Quick Learner
-- Hardworking
-- Communication Skills
-- Teamwork
-- Adaptability
-- Creative Thinking
-
----
-
-## 🎨 Interests
-
+I am interested in:
 - Web Development
 - UI/UX Design
+- Frontend Development
 - Full Stack Development
-- Learning New Technologies
-- Creative Website Design
+
+## Portfolio Sections
+
+1. Home – Professional introduction
+2. About – Personal and academic introduction
+3. Skills – Technical skills and tools
+4. Projects – Selected development and design work
+5. Experience & Education – Internship and academic details
+6. Contact – Email and professional profile links
+
+## Technical Skills
+
+- Java (Beginner)
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Responsive Web Design
+- Figma
+- Wireframing and Prototyping
+- Wix and WordPress
+- Canva
+
+## Projects
+
+### 1. Hope Foundation NGO Website
+Designed and developed a responsive NGO website using Wix, focusing on clear navigation and community engagement.
+
+Live Website:
+https://nimmakayalatejaswa.wixsite.com/hope-foundation
+
+### 2. Personal Portfolio Website
+A responsive portfolio website built using HTML, CSS and JavaScript.
+
+### 3. Food Waste Management Solution
+An AI-powered food redistribution concept presented at Tech Spirit 2026 Hackathon.
+
+### 4. Mobile App Redesign
+A UI/UX case study focused on wireframes, user journey mapping, prototyping and accessibility.
+
+## Internship Experience
+
+**Web Development Intern – InAmigos Foundation**
+
+- Remote internship experience.
+- Worked with HTML, CSS and JavaScript.
+- Used Wix and WordPress for website development.
+- Created layouts and design assets using Figma and Canva.
+
+## Education
+
+**B.Tech – Computer Science Engineering**  
+Annamacharya Institute of Technology and Sciences, Tirupati  
+2024–2028 | CGPA: 8.88
+
+**Intermediate – MPC**  
+Gurudeva Vasistah Junior College, Railway Kodur  
+941 / 1000
+
+**Secondary School**  
+Victory High School, Railway Kodur  
+553 / 600
+
+## Workshops and Events
+
+- Tech Spirit 2026 Hackathon
+- Full Stack Development Webinar – Manitech
+- Dexterity Webinar
+- MCP NXT Wave Workshop
+- Generative AI & LLM Workshop – BrainoSolutions
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Contact
+
+- Email: nimmakayalatejaswani@gmail.com
+- LinkedIn: https://www.linkedin.com/in/tejaswani-n-3a2735391/
+- GitHub: https://github.com/nimmakayalatejaswani-ops
+- Location: Tirupati, Andhra Pradesh, India
 
 ---
 
-## 📬 Contact Me
-
-- **Name:** N. Tejaswani
-- **Email:** nimmakayalatejaswani@gmail.com
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/tejaswani-n-3a2735391/)
-- **GitHub:** [View my GitHub](https://github.com/nimmakayalatejaswani-ops)
-
----
-
-## 🌐 Live Portfolio
-
-[**Visit My Personal Portfolio Website**](https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio/)
-
----
-
-## 🧰 Technologies Used
-
-- HTML5 – Website structure
-- CSS3 – Styling and layout
-- JavaScript – Navigation interactions
-
----
-
-## 💙 Thank You for Visiting!
-
-Every project is a new opportunity to learn, improve and create something meaningful.
-
-**Learning Today, Building Tomorrow!**
-
-© 2026 N. TEJASWANI
+© 2026 Tejaswani Nimmakayala. All rights reserved.
