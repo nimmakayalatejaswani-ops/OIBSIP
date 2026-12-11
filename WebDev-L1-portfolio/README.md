@@ -1,5 +1,9 @@
 
 # Tejaswani Nimmakayala | Professional Portfolio
+## Live Portfolio Website
+
+🌐 **Visit my Portfolio:**  
+https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio/
 
 ## About the Project
 
