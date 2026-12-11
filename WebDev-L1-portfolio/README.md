@@ -1,9 +1,6 @@
 
 # Tejaswani Nimmakayala | Professional Portfolio
-## Live Portfolio Website
 
-🌐 **Visit my Portfolio:**  
-WebDev-L1-portfolio/tejaswani_elegant_professional_portfolio.html
 ## About the Project
 
 This is my personal professional portfolio website. It presents my academic background, technical skills, internship experience, projects, workshops and career interests in a clean and responsive design.
