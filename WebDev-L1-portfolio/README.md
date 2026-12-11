@@ -3,7 +3,7 @@
 ## Live Portfolio Website
 
 🌐 **Visit my Portfolio:**  
-https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio/
+[https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio]
 
 ## About the Project
 
