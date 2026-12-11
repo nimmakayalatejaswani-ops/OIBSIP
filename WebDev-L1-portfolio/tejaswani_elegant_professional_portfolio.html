@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Tejaswani Nimmakayala — Computer Science Engineering student, web developer and UI/UX enthusiast.">
+  <title>Tejaswani Nimmakayala | Portfolio</title>
+  <style>
+    :root {
+      --navy: #342238;
+      --blue: #9a5878;
+      --sky: #f5e9ef;
+      --ink: #302631;
+      --muted: #756b75;
+      --line: #eadfe6;
+      --paper: #fffdfd;
+      --soft: #fbf7f8;
+      --shadow: 0 18px 55px rgba(75, 43, 65, .09);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-snap-type: y proximity; }
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--soft);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: fixed; inset: 0 0 auto 0; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 15px clamp(18px, 6vw, 86px);
+      background: rgba(255,255,255,.92);
+      border-bottom: 1px solid rgba(234,223,230,.9);
+      backdrop-filter: blur(14px);
+    }
+    .brand { font-weight: 800; letter-spacing: -.04em; color: var(--navy); font-size: 1.08rem; }
+    .brand span { color: var(--blue); }
+    nav { display: flex; gap: clamp(12px, 2.2vw, 30px); align-items: center; }
+    nav a { font-size: .88rem; font-weight: 650; color: #52627a; transition: color .2s; }
+    nav a:hover, nav a.active { color: var(--blue); }
+    .menu-btn { display: none; border: 0; background: none; font-size: 1.5rem; color: var(--navy); }
+    .slide {
+      min-height: 100vh; padding: 112px clamp(20px, 8vw, 120px) 64px;
+      display: flex; align-items: center; scroll-snap-align: start;
+    }
+    .wrap { width: min(1120px, 100%); margin: auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: var(--blue); background: var(--sky); border-radius: 999px;
+      padding: 7px 13px; font-size: .78rem; font-weight: 800;
+      letter-spacing: .09em; text-transform: uppercase;
+    }
+    .eyebrow:before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #b77a98; }
+    h1, h2, h3 { color: var(--navy); line-height: 1.12; letter-spacing: -.04em; }
+    h1 { font-size: clamp(2.7rem, 6.5vw, 5.6rem); margin: 23px 0 20px; max-width: 820px; }
+    h1 em { color: var(--blue); font-style: normal; }
+    h2 { font-size: clamp(2.1rem, 4.2vw, 3.35rem); margin: 16px 0 20px; }
+    h3 { font-size: 1.2rem; margin-bottom: 9px; letter-spacing: -.02em; }
+    p { color: var(--muted); }
+    .lead { font-size: clamp(1.05rem, 1.7vw, 1.24rem); max-width: 690px; }
+    .hero { background: radial-gradient(circle at 85% 25%, #e0eaff 0, transparent 30%), linear-gradient(135deg, #fff 0%, #f3f7ff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.5fr .7fr; align-items: center; gap: 55px; }
+    .hero-actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 30px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 9px;
+      border-radius: 10px; padding: 12px 19px; font-weight: 750; font-size: .94rem;
+      border: 1px solid var(--blue); transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+    .primary { background: var(--blue); color: white; }
+    .secondary { background: white; color: var(--blue); }
+    .profile-card {
+      width: min(290px, 100%); aspect-ratio: 1; border-radius: 32px;
+      background: linear-gradient(145deg, #4a3048, #a66d88);
+      display: grid; place-items: center; color: white; margin: auto;
+      box-shadow: 0 25px 65px rgba(125,75,105,.20); position: relative;
+    }
+    .profile-card strong { font-size: 5rem; letter-spacing: -.08em; font-family: Georgia, serif; font-weight: 500; }
+    .profile-card:after { content: "CSE  •  WEB DEVELOPMENT"; position: absolute; bottom: 24px; font-size: .68rem; letter-spacing: .14em; opacity: .8; }
+    .section-head { margin-bottom: 35px; }
+    .section-head p { max-width: 650px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      padding: 25px; box-shadow: 0 8px 28px rgba(75,43,65,.035);
+    }
+    .card p { font-size: .95rem; }
+    .card-icon {
+      width: 43px; height: 43px; border-radius: 12px; display: grid; place-items: center;
+      background: var(--sky); color: var(--blue); font-size: 1.2rem; margin-bottom: 18px;
+    }
+    .about-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 30px; align-items: stretch; }
+    .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 22px; }
+    .fact { background: #fff; border: 1px solid var(--line); padding: 16px; border-radius: 13px; }
+    .fact strong { display: block; color: var(--navy); font-size: 1.05rem; }
+    .fact span { color: var(--muted); font-size: .82rem; }
+    .skill-group { margin-bottom: 18px; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-group h3 { font-size: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 12px; }
+    .tag { padding: 7px 12px; border-radius: 8px; background: #f7eff3; color: #604c5d; font-size: .86rem; font-weight: 650; }
+    .project-card { display: flex; flex-direction: column; min-height: 250px; }
+    .project-card .project-type { color: var(--blue); font-size: .76rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; margin-bottom: 12px; }
+    .project-card p { flex: 1; }
+    .project-card .tags { margin-top: 18px; }
+    .timeline { display: grid; gap: 18px; }
+    .timeline-item { border-left: 3px solid #e4c7d6; padding: 2px 0 5px 20px; }
+    .timeline-item .date { color: var(--blue); font-size: .8rem; font-weight: 800; letter-spacing: .04em; }
+    .timeline-item h3 { margin: 5px 0; }
+    .contact { background: linear-gradient(135deg, #342238, #68445f); }
+    .contact h2, .contact h3 { color: white; }
+    .contact p { color: #eadbe4; }
+    .contact .eyebrow { background: rgba(255,255,255,.12); color: #f7eaf0; }
+    .contact .eyebrow:before { background: #d8a9c0; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+    .contact-list { display: grid; gap: 12px; }
+    .contact-link { display: flex; gap: 13px; align-items: center; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,.09); color: white; overflow-wrap: anywhere; }
+    .contact-link span { color: #e8cbd9; font-size: .78rem; display: block; }
+    .contact-link strong { font-size: .94rem; }
+    footer { text-align: center; color: #d8c2d0; font-size: .82rem; margin-top: 45px; }
+    .small-note { font-size: .82rem; margin-top: 16px; }
+    @media (max-width: 850px) {
+      .hero-grid, .about-layout, .contact-grid { grid-template-columns: 1fr; }
+      .profile-card { width: 210px; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .slide { padding-top: 105px; }
+    }
+    @media (max-width: 620px) {
+      .topbar { padding: 13px 18px; }
+      .menu-btn { display: block; }
+      nav {
+        display: none; position: absolute; top: 62px; left: 0; right: 0;
+        background: white; padding: 18px 22px; border-bottom: 1px solid var(--line);
+        flex-direction: column; align-items: flex-start;
+      }
+      nav.open { display: flex; }
+      .slide { min-height: auto; padding: 105px 20px 70px; }
+      #home { min-height: 100vh; }
+      .grid-2, .grid-3, .facts { grid-template-columns: 1fr; }
+      .profile-card { margin: 5px auto 0; }
+      h1 { font-size: 2.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">TEJASWANI<span>.</span></a>
+    <button class="menu-btn" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="slide hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Computer Science Engineering</span>
+          <h1>Hello, I'm<br><em>Tejaswani</em> Nimmakayala.</h1>
+          <p class="lead">A Computer Science Engineering student interested in building responsive web experiences and creating thoughtful, user-friendly digital interfaces.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Explore my work ↗</a>
+            <a class="btn secondary" href="#contact">Get in touch</a>
+          </div>
+          <p class="small-note">Web Development · UI/UX Design · Frontend Development</p>
+        </div>
+        <div class="profile-card" aria-label="Tejaswani initials"><strong>TN</strong></div>
+      </div>
+    </section>
+
+    <section class="slide" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">A little about me</span>
+          <h2>Curious by nature.<br>Focused on creating.</h2>
+        </div>
+        <div class="about-layout">
+          <div class="card">
+            <h3>My introduction</h3>
+            <p>I am pursuing a B.Tech in Computer Science Engineering at Annamacharya Institute of Technology and Sciences, Tirupati. I have hands-on experience in web development through my internship at InAmigos Foundation, where I worked with web technologies and website-building platforms.</p>
+            <p style="margin-top:14px">I enjoy combining development and design to make websites clear, accessible and easy to use. I am looking for opportunities in Web Development, UI/UX Design and Full Stack Development where I can learn, contribute and grow.</p>
+          </div>
+          <div class="card">
+            <h3>At a glance</h3>
+            <div class="facts">
+              <div class="fact"><strong>8.88</strong><span>Current CGPA</span></div>
+              <div class="fact"><strong>2024–2028</strong><span>B.Tech timeline</span></div>
+              <div class="fact"><strong>Tirupati</strong><span>Andhra Pradesh, India</span></div>
+              <div class="fact"><strong>3 languages</strong><span>English, Telugu, Hindi</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="skills" style="background:#f2f6fd">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">What I work with</span>
+          <h2>Skills &amp; tools</h2>
+          <p>A growing toolkit across frontend development, databases and user experience design.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="skill-group"><h3>Programming &amp; web</h3><div class="tags"><span class="tag">Java · Beginner</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive Web Design</span></div></div>
+            <div class="skill-group"><h3>Database</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Database Management</span></div></div>
+          </div>
+          <div class="card">
+            <div class="skill-group"><h3>UI/UX &amp; design</h3><div class="tags"><span class="tag">Figma</span><span class="tag">Wireframing</span><span class="tag">Prototyping</span><span class="tag">User Journey Mapping</span><span class="tag">Accessibility</span></div></div>
+            <div class="skill-group"><h3>Platforms &amp; productivity</h3><div class="tags"><span class="tag">Wix</span><span class="tag">WordPress</span><span class="tag">Canva</span><span class="tag">MS Office</span><span class="tag">Google Workspace</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Selected work</span>
+          <h2>Projects &amp; explorations</h2>
+          <p>A selection of development, design and problem-solving work.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card project-card">
+            <div class="project-type">Website · Wix</div>
+            <h3>Hope Foundation NGO Website</h3>
+            <p>Designed and developed a responsive NGO website with Home, About, Mission, Services, Volunteer, Donation and Contact sections, with a focus on clear navigation and community engagement.</p>
+            <div class="tags"><span class="tag">Wix</span><span class="tag">UI/UX</span><span class="tag">Responsive Design</span></div>
+            <p style="margin-top:16px"><a href="https://nimmakayalatejaswa.wixsite.com/hope-foundation" target="_blank" rel="noopener" style="color:#9a5878;font-weight:750">View live website ↗</a></p>
+          </article>
+          <article class="card project-card">
+            <div class="project-type">Frontend · Personal project</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>Built a responsive portfolio to present my skills, education, projects and career interests in a clear, accessible format.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </article>
+          <article class="card project-card">
+            <div class="project-type">Hackathon · Concept</div>
+            <h3>Food Waste Management Solution</h3>
+            <p>Presented an AI-powered food redistribution concept connecting food donors with beneficiaries, with proposed analytics and waste-reduction tracking.</p>
+            <div class="tags"><span class="tag">Problem Solving</span><span class="tag">AI Concept</span><span class="tag">Tech Spirit 2026</span></div>
+          </article>
+          <article class="card project-card">
+            <div class="project-type">UI/UX · Case study</div>
+            <h3>Mobile App Redesign</h3>
+            <p>Explored improvements to a mobile app experience through wireframes, user journey maps and prototypes, focusing on accessibility and usability.</p>
+            <div class="tags"><span class="tag">Figma</span><span class="tag">Wireframes</span><span class="tag">Prototyping</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="experience" style="background:#f2f6fd">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">My journey</span>
+          <h2>Experience &amp; education</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Work experience</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="date">MAY 2026 – JUNE 2026 · REMOTE</div>
+                <h3>Web Development Intern</h3>
+                <p><strong>InAmigos Foundation</strong></p>
+                <p>Worked with HTML, CSS, JavaScript and Wix/WordPress. Used Figma and Canva to create webpage layouts and design assets.</p>
+              </div>
+            </div>
+            <h3 style="margin-top:28px">Workshops &amp; events</h3>
+            <p>Tech Spirit 2026 Hackathon · Full Stack Development Webinar (Manitech) · Dexterity Webinar · MCP NXT Wave Workshop · Generative AI &amp; LLM Workshop (BrainoSolutions)</p>
+          </div>
+          <div class="card">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="date">2024 – 2028</div>
+                <h3>B.Tech · Computer Science Engineering</h3>
+                <p>Annamacharya Institute of Technology and Sciences (AITS), Tirupati</p>
+                <p><strong>CGPA: 8.88</strong></p>
+              </div>
+              <div class="timeline-item">
+                <div class="date">2024</div>
+                <h3>Intermediate · MPC</h3>
+                <p>Gurudeva Vasistah Junior College, Railway Kodur</p>
+                <p><strong>941 / 1000</strong></p>
+              </div>
+              <div class="timeline-item">
+                <div class="date">2022</div>
+                <h3>Secondary School</h3>
+                <p>Victory High School, Railway Kodur</p>
+                <p><strong>553 / 600</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="small-note">Strengths: Communication, teamwork, problem solving, quick learning, adaptability and time management.</p>
+      </div>
+    </section>
+
+    <section class="slide contact" id="contact">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Let's connect</span>
+            <h2>Have an opportunity<br>or an idea?</h2>
+            <p class="lead">I’m open to learning opportunities and internships in Web Development, UI/UX Design and Full Stack Development.</p>
+          </div>
+          <div class="contact-list">
+            <a class="contact-link" href="mailto:nimmakayalatejaswani@gmail.com"><div>✉</div><div><span>Email</span><strong>nimmakayalatejaswani@gmail.com</strong></div></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/tejaswani-n/" target="_blank" rel="noopener"><div>in</div><div><span>LinkedIn</span><strong>linkedin.com/in/tejaswani-n</strong></div></a>
+            <a class="contact-link" href="https://github.com/tejaswani-n" target="_blank" rel="noopener"><div>⌘</div><div><span>GitHub</span><strong>github.com/tejaswani-n</strong></div></a>
+            <div class="contact-link"><div>⌖</div><div><span>Location</span><strong>Tirupati, Andhra Pradesh, India</strong></div></div>
+          </div>
+        </div>
+        <footer>© 2026 Tejaswani Nimmakayala · Designed with purpose.</footer>
+      </div>
+    </section>
+  </main>
+  <script>
+    const navLinks = document.querySelectorAll('nav a');
+    const sections = document.querySelectorAll('main section');
+    const nav = document.querySelector('nav');
+    navLinks.forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { threshold: 0.45 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
