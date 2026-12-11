@@ -1,28 +1,30 @@
 
-# ✨ N. TEJASWANI | Personal Portfolio
+# 💙 N. TEJASWANI
+### Personal Portfolio | Computer Science Engineering Student
 
-### B.Tech Computer Science Engineering Student | Aspiring Web Developer | UI/UX Enthusiast
+> "Learning Today, Building Tomorrow!"
 
-Welcome to my personal portfolio! This website represents my learning journey, technical skills, academic background and interest in building creative digital experiences.
-
-I am a passionate Computer Science Engineering student who enjoys exploring new technologies, developing websites and continuously improving my technical skills.
+Welcome to my personal portfolio! This website showcases my academic journey, technical skills, internship experience, projects and career interests.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering.
-- 🏫 Annamacharya Institute of Technology and Science, Tirupati.
-- 📅 Expected Graduation: 2028.
-- 💡 Interested in Web Development, UI/UX Design and Full Stack Development.
-- 🌱 Always excited to learn new technologies and develop practical skills.
-- 🤝 Believe in teamwork, communication and continuous learning.
+I am **N. Tejaswani**, a Computer Science and Engineering student at Annamacharya Institute of Technology and Science, Tirupati.
+
+I am passionate about technology, creative website development and learning new skills. I enjoy transforming ideas into meaningful digital experiences.
+
+- 🎓 B.Tech – Computer Science and Engineering
+- 🏫 Annamacharya Institute of Technology and Science, Tirupati
+- 📅 Expected Graduation: 2028
+- 💡 Interested in Web Development, UI/UX Design and Full Stack Development
+- 🌱 Always eager to learn and explore new technologies
 
 ---
 
 ## 🎯 Career Objective
 
-To build a successful career in the technology field by applying my programming knowledge, creativity and problem-solving skills while continuously learning and contributing to innovative projects.
+To establish a career in the IT industry by applying my technical knowledge, creativity and problem-solving abilities. I aim to continuously develop my skills, gain practical experience and contribute to innovative projects.
 
 ---
 
@@ -30,36 +32,40 @@ To build a successful career in the technology field by applying my programming 
 
 | Category | Skills |
 |---|---|
-| Programming | Java |
+| Programming Language | Java |
 | Web Technologies | HTML5, CSS3 |
 | Database | SQL |
-| Design Tools | Canva |
-| Design Interests | UI/UX Design |
+| Design Tool | Canva |
+| Areas of Interest | UI/UX, Web Development, Full Stack Development |
 
 ---
 
 ## 💼 Internship Experience
 
-### Web Development Intern – InAmigos Foundation
-- Worked on website development-related activities.
-- Explored Wix website creation and design.
-- Practiced website improvement analysis.
-- Explored NGO website features using Figma.
+### 1. InAmigos Foundation – Web Development Intern
 
-### Web Development and Designing Intern – Oasis Infobyte
-- Working on practical frontend development tasks.
-- Developing projects using HTML and CSS.
-- Improving responsive web design and implementation skills.
+- Practiced website creation using Wix.
+- Explored website improvement ideas.
+- Worked on NGO website design concepts.
+- Explored Figma for designing website features.
+
+### 2. Oasis Infobyte – Web Development and Designing Intern
+
+- Developing practical frontend projects.
+- Practicing HTML5 and CSS3.
+- Improving website design and development skills.
+- Gaining hands-on experience through project-based learning.
 
 ---
 
 ## 🚀 Projects
 
 ### 1. Wanderly – Travel Landing Page
+
 A travel-themed landing page designed to showcase beautiful destinations.
 
 **Features:**
-- Attractive homepage and navigation bar.
+- Attractive homepage and navigation.
 - Popular destination cards.
 - About and Contact sections.
 - Responsive-friendly design.
@@ -67,25 +73,41 @@ A travel-themed landing page designed to showcase beautiful destinations.
 **Technologies:** HTML5, CSS3.
 
 ### 2. Personal Portfolio Website
-A personal website created to showcase my academic profile, skills, projects and contact information.
+
+A professional portfolio website designed in a full-screen slide presentation format.
 
 **Features:**
-- Professional introduction.
-- About Me section.
-- Technical skills showcase.
-- Project descriptions.
-- Contact information.
+- Five separate full-screen sections.
+- Smooth scrolling navigation.
+- Keyboard navigation using arrow keys.
+- About, Skills, Projects and Contact sections.
+- Responsive design for mobile devices.
 
-**Technologies:** HTML5, CSS3.
+**Technologies:** HTML5, CSS3, JavaScript.
 
 ### 3. Food Waste Management – Hackathon Concept
-A concept focused on connecting food donors with NGOs and volunteers.
+
+A proposed solution to connect food donors with NGOs and volunteers.
 
 **Proposed Features:**
-- Listing available excess food.
-- Matching donors with nearby NGOs.
-- Considering food quantity and pickup urgency.
+- Listing excess food with quantity and location.
+- Matching donors with suitable NGOs.
+- Considering pickup urgency.
 - Supporting timely food collection and distribution.
+
+---
+
+## 🎓 Education
+
+| Qualification | Score |
+|---|---|
+| B.Tech CSE | CGPA 8.88 |
+| Intermediate | 941/1000 |
+| SSC | 553/600 |
+
+**College:** Annamacharya Institute of Technology and Science, Tirupati.
+
+**Expected Graduation:** 2028.
 
 ---
 
@@ -93,7 +115,7 @@ A concept focused on connecting food donors with NGOs and volunteers.
 
 - Quick Learner
 - Hardworking
-- Communication
+- Communication Skills
 - Teamwork
 - Adaptability
 - Creative Thinking
@@ -104,39 +126,39 @@ A concept focused on connecting food donors with NGOs and volunteers.
 
 - Web Development
 - UI/UX Design
+- Full Stack Development
 - Learning New Technologies
 - Creative Website Design
-- Exploring Digital Tools
 
 ---
 
-## 📜 Academic Achievements
+## 📬 Contact Me
 
-- B.Tech CSE – CGPA: 8.88
-- Intermediate – 941/1000
-- SSC – 553/600
-
----
-
-## 📬 Connect With Me
-
+- **Name:** N. Tejaswani
 - **Email:** nimmakayalatejaswani@gmail.com
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/tejaswani-n-3a2735391/)
-- **GitHub:** [View my GitHub profile](https://github.com/nimmakayalatejaswani-ops)
+- **GitHub:** [View my GitHub](https://github.com/nimmakayalatejaswani-ops)
 
 ---
 
 ## 🌐 Live Portfolio
 
-[Visit My Personal Portfolio](https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio/)
+[**Visit My Personal Portfolio Website**](https://nimmakayalatejaswani-ops.github.io/OIBSIP/WebDev-L1-portfolio/)
 
 ---
 
-### 💙 Thank You for Visiting!
+## 🧰 Technologies Used
 
-I believe every new project is an opportunity to learn, improve and create something meaningful.
+- HTML5 – Website structure
+- CSS3 – Styling and layout
+- JavaScript – Navigation interactions
 
-**"Learning today, building tomorrow."**
+---
+
+## 💙 Thank You for Visiting!
+
+Every project is a new opportunity to learn, improve and create something meaningful.
+
+**Learning Today, Building Tomorrow!**
 
 © 2026 N. TEJASWANI
-
